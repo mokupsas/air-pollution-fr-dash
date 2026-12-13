@@ -1,0 +1,213 @@
+{
+ "files": 29,
+ "size_mb": 935.5,
+ "rows_total": 17317133,
+ "rows_fr": 771446,
+ "countries": 95,
+ "cities_world": 618,
+ "cities_fr": 27,
+ "species": [
+  "aqi",
+  "co",
+  "dew",
+  "humidity",
+  "mepaqi",
+  "neph",
+  "no2",
+  "o3",
+  "pm1",
+  "pm10",
+  "pm25",
+  "pol",
+  "precipitation",
+  "pressure",
+  "so2",
+  "temperature",
+  "uvi",
+  "wd",
+  "wind gust",
+  "wind speed",
+  "wind-gust",
+  "wind-speed"
+ ],
+ "cpu": 10,
+ "t_seq": 13.8,
+ "t_par": 2.5,
+ "speedup": 5.55,
+ "per_file": [
+  {
+   "file": "latest.csv",
+   "mb": 95.5,
+   "rows": 1774656,
+   "fr": 87838
+  },
+  {
+   "file": "waqi-2019Q1.csv",
+   "mb": 26.5,
+   "rows": 491161,
+   "fr": 22912
+  },
+  {
+   "file": "waqi-2019Q2.csv",
+   "mb": 28.2,
+   "rows": 522904,
+   "fr": 23519
+  },
+  {
+   "file": "waqi-2019Q3.csv",
+   "mb": 31.6,
+   "rows": 582606,
+   "fr": 26788
+  },
+  {
+   "file": "waqi-2019Q4.csv",
+   "mb": 31.3,
+   "rows": 578226,
+   "fr": 26526
+  },
+  {
+   "file": "waqi-2020Q1.csv",
+   "mb": 29.1,
+   "rows": 539573,
+   "fr": 23653
+  },
+  {
+   "file": "waqi-2020Q2.csv",
+   "mb": 32.6,
+   "rows": 602520,
+   "fr": 25208
+  },
+  {
+   "file": "waqi-2020Q3.csv",
+   "mb": 32.4,
+   "rows": 598100,
+   "fr": 24867
+  },
+  {
+   "file": "waqi-2020Q4.csv",
+   "mb": 31.7,
+   "rows": 586937,
+   "fr": 24959
+  },
+  {
+   "file": "waqi-2021Q1.csv",
+   "mb": 32.0,
+   "rows": 590729,
+   "fr": 25203
+  },
+  {
+   "file": "waqi-2021Q2.csv",
+   "mb": 31.8,
+   "rows": 587119,
+   "fr": 25128
+  },
+  {
+   "file": "waqi-2021Q3.csv",
+   "mb": 30.8,
+   "rows": 570079,
+   "fr": 24835
+  },
+  {
+   "file": "waqi-2021Q4.csv",
+   "mb": 29.6,
+   "rows": 548423,
+   "fr": 24279
+  },
+  {
+   "file": "waqi-2022Q1.csv",
+   "mb": 30.8,
+   "rows": 569108,
+   "fr": 24421
+  },
+  {
+   "file": "waqi-2022Q2.csv",
+   "mb": 31.1,
+   "rows": 573836,
+   "fr": 24238
+  },
+  {
+   "file": "waqi-2022Q3.csv",
+   "mb": 30.9,
+   "rows": 570466,
+   "fr": 24262
+  },
+  {
+   "file": "waqi-2022Q4.csv",
+   "mb": 29.8,
+   "rows": 551341,
+   "fr": 22632
+  },
+  {
+   "file": "waqi-2023Q1.csv",
+   "mb": 29.9,
+   "rows": 553335,
+   "fr": 23743
+  },
+  {
+   "file": "waqi-2023Q2.csv",
+   "mb": 30.6,
+   "rows": 564703,
+   "fr": 25119
+  },
+  {
+   "file": "waqi-2023Q3.csv",
+   "mb": 30.2,
+   "rows": 559139,
+   "fr": 25005
+  },
+  {
+   "file": "waqi-2023Q4.csv",
+   "mb": 29.7,
+   "rows": 550638,
+   "fr": 25254
+  },
+  {
+   "file": "waqi-2024Q1.csv",
+   "mb": 27.5,
+   "rows": 509010,
+   "fr": 23031
+  },
+  {
+   "file": "waqi-2024Q2.csv",
+   "mb": 27.4,
+   "rows": 507318,
+   "fr": 22580
+  },
+  {
+   "file": "waqi-2024Q3.csv",
+   "mb": 29.6,
+   "rows": 547517,
+   "fr": 24604
+  },
+  {
+   "file": "waqi-2024Q4.csv",
+   "mb": 29.8,
+   "rows": 553561,
+   "fr": 24965
+  },
+  {
+   "file": "waqi-2025Q1.csv",
+   "mb": 29.5,
+   "rows": 545119,
+   "fr": 24340
+  },
+  {
+   "file": "waqi-2025Q2.csv",
+   "mb": 28.4,
+   "rows": 525668,
+   "fr": 23006
+  },
+  {
+   "file": "waqi-2025Q3.csv",
+   "mb": 28.9,
+   "rows": 535854,
+   "fr": 24229
+  },
+  {
+   "file": "waqi-2025Q4.csv",
+   "mb": 28.4,
+   "rows": 527487,
+   "fr": 24302
+  }
+ ]
+}
